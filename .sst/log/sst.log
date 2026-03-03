@@ -1,0 +1,95 @@
+time=2026-03-03T17:53:42.771+11:00 level=INFO msg="checking for pulumi" path=/home/michael/.config/sst/bin/pulumi
+time=2026-03-03T17:53:42.859+11:00 level=INFO msg="checking for bun" path=/home/michael/.config/sst/bin/bun
+time=2026-03-03T17:53:42.861+11:00 level=INFO msg="initializing project" version=4.1.5
+time=2026-03-03T17:53:42.861+11:00 level=INFO msg="esbuild building" out=/home/michael/sharpless/.sst/platform/sst.config.1772520822861.mjs
+time=2026-03-03T17:53:42.862+11:00 level=INFO msg="esbuild built" outfile=/home/michael/sharpless/.sst/platform/sst.config.1772520822861.mjs
+time=2026-03-03T17:53:42.862+11:00 level=INFO msg="evaluating config"
+time=2026-03-03T17:53:42.881+11:00 level=INFO msg="config evaluated"
+time=2026-03-03T17:53:42.881+11:00 level=INFO msg="checking platform"
+time=2026-03-03T17:53:42.881+11:00 level=INFO msg="loading home"
+time=2026-03-03T17:53:42.881+11:00 level=INFO msg="aws credentials found" region=ap-southeast-2 profile=default
+time=2026-03-03T17:53:42.881+11:00 level=INFO msg="fetching bootstrap"
+time=2026-03-03T17:53:42.967+11:00 level=INFO msg="found existing bootstrap" data="{\"version\":5,\"asset\":\"sst-asset-khcxzaurubuc\",\"assetEcrRegistryId\":\"481588845003\",\"assetEcrUrl\":\"481588845003.dkr.ecr.ap-southeast-2.amazonaws.com/sst-asset\",\"state\":\"sst-state-khcxzaurubuc\",\"appsyncHttp\":\"\",\"appsyncRealtime\":\"\"}"
+time=2026-03-03T17:53:42.967+11:00 level=INFO msg="loaded config" app=sharpless stage=production
+time=2026-03-03T17:53:42.967+11:00 level=INFO msg="initializing ui" isTTY=true
+time=2026-03-03T17:53:42.968+11:00 level=INFO msg="server port assigned" port=13557
+time=2026-03-03T17:53:42.968+11:00 level=INFO msg="running stack command" service=project.run cmd=deploy
+time=2026-03-03T17:53:42.968+11:00 level=INFO msg="INFO locking app=sharpless stage=production"
+time=2026-03-03T17:53:42.968+11:00 level=INFO msg="INFO getting data key=lock app=sharpless stage=production"
+time=2026-03-03T17:53:42.968+11:00 level=INFO msg=starting service=server
+time=2026-03-03T17:53:42.970+11:00 level=INFO msg=server service=server addr=0.0.0.0:13557
+time=2026-03-03T17:53:42.971+11:00 level=INFO msg="server ready to accept connections" service=server
+time=2026-03-03T17:53:43.105+11:00 level=INFO msg="INFO putting update app=sharpless stage=production"
+time=2026-03-03T17:53:43.172+11:00 level=INFO msg="INFO getting passphrase app=sharpless stage=production"
+time=2026-03-03T17:53:43.232+11:00 level=INFO msg="INFO passphrase not found, setting passphrase app=sharpless stage=production"
+time=2026-03-03T17:53:43.328+11:00 level=INFO msg="INFO pulling state app=sharpless stage=production out=/home/michael/sharpless/.sst/pulumi/fe634d86a7473445acb308ed/.pulumi/stacks/sharpless/production.json"
+time=2026-03-03T17:53:43.736+11:00 level=INFO msg="got previous deployment" service=project.run updateID=fe634d86a7473445acb308ed
+time=2026-03-03T17:53:43.736+11:00 level=INFO msg="esbuild building" out=/home/michael/sharpless/.sst/platform/sst.config.1772520823328.mjs
+time=2026-03-03T17:53:43.762+11:00 level=INFO msg="esbuild built" outfile=/home/michael/sharpless/.sst/platform/sst.config.1772520823328.mjs
+time=2026-03-03T17:53:43.766+11:00 level=INFO msg="built sst.config.ts" service=project.run updateID=fe634d86a7473445acb308ed to=/home/michael/sharpless/.sst/platform/sst.config.1772520823328.mjs
+time=2026-03-03T17:53:43.768+11:00 level=INFO msg="tracked files" service=project.run updateID=fe634d86a7473445acb308ed
+time=2026-03-03T17:53:43.768+11:00 level=INFO msg="INFO getting data key=secret app=sharpless stage=_fallback"
+time=2026-03-03T17:53:43.768+11:00 level=INFO msg="INFO getting data key=secret app=sharpless stage=production"
+time=2026-03-03T17:53:43.826+11:00 level=INFO msg="starting pulumi" service=project.run updateID=fe634d86a7473445acb308ed args="[/home/michael/.config/sst/bin/pulumi up --yes -f --stack organization/sharpless/production --non-interactive --event-log /home/michael/sharpless/.sst/pulumi/fe634d86a7473445acb308ed/eventlog.json --config aws:region=ap-southeast-2 --config aws:defaultTags={\"tags\":{\"sst:app\":\"sharpless\",\"sst:stage\":\"production\"}}]"
+time=2026-03-03T17:53:47.345+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:53:48.352+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:53:48.430+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:53:49.458+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:53:49.760+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:53:49.861+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:53:50.062+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:53:51.370+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:53:51.573+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:53:52.550+11:00 level=INFO msg="rpc request" method=POST url=/rpc
+time=2026-03-03T17:53:52.578+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:53:52.929+11:00 level=INFO msg="rpc request" method=POST url=/rpc
+time=2026-03-03T17:53:52.981+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:53:53.162+11:00 level=INFO msg="rpc request" method=POST url=/rpc
+time=2026-03-03T17:53:53.163+11:00 level=INFO msg="building function" runtime=nodejs24.x functionID=SharplessWebServerApsoutheast2
+time=2026-03-03T17:53:53.164+11:00 level=INFO msg="loader info" service=runtime.node functionID=SharplessWebServerApsoutheast2 loader=map[]
+time=2026-03-03T17:53:53.164+11:00 level=INFO msg="running esbuild" service=runtime.node functionID=SharplessWebServerApsoutheast2
+time=2026-03-03T17:53:53.184+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:53:53.214+11:00 level=INFO msg="esbuild finished" service=runtime.node functionID=SharplessWebServerApsoutheast2
+time=2026-03-03T17:53:53.214+11:00 level=ERROR msg="esbuild error" service=runtime.node functionID=SharplessWebServerApsoutheast2 error="{ID:ignored-bare-import PluginName: Text:Ignoring this import because \".svelte-kit/svelte-kit-sst/server/chunks/utils.js\" was marked as having no side effects Location:0xc0001c6ae0 Notes:[{Text:It was excluded from the \"sideEffects\" array in the enclosing \"package.json\" file: Location:0xc0001c68a0}] Detail:<nil>}"
+time=2026-03-03T17:53:53.214+11:00 level=INFO msg="function built" runtime=nodejs24.x functionID=SharplessWebServerApsoutheast2
+time=2026-03-03T17:53:53.265+11:00 level=INFO msg="rpc request" method=POST url=/rpc
+time=2026-03-03T17:53:53.291+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:53:53.486+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:53:53.889+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:53:53.931+11:00 level=INFO msg="rpc request" method=POST url=/rpc
+time=2026-03-03T17:53:54.898+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:53:55.402+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:53:58.425+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:54:06.955+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:54:17.772+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:54:17.887+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:54:17.996+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:54:18.115+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:54:18.474+11:00 level=INFO msg="rpc request" method=POST url=/rpc
+time=2026-03-03T17:54:18.476+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:54:19.685+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:54:28.644+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:54:29.852+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:54:32.976+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:54:33.057+11:00 level=INFO msg="rpc request" method=POST url=/rpc
+time=2026-03-03T17:54:33.062+11:00 level=INFO msg="rpc request" method=POST url=/rpc
+time=2026-03-03T17:54:33.067+11:00 level=INFO msg="rpc request" method=POST url=/rpc
+time=2026-03-03T17:54:33.076+11:00 level=INFO msg="rpc request" method=POST url=/rpc
+time=2026-03-03T17:54:33.984+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:55:08.040+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:57:45.092+11:00 level=INFO msg="pulumi exited" service=project.run updateID=fe634d86a7473445acb308ed err=<nil>
+time=2026-03-03T17:57:45.092+11:00 level=INFO msg="eof and exited" service=project.run updateID=fe634d86a7473445acb308ed eofs=0
+time=2026-03-03T17:57:45.092+11:00 level=INFO msg="eof and exited" service=project.run updateID=fe634d86a7473445acb308ed eofs=1
+time=2026-03-03T17:57:45.092+11:00 level=INFO msg="breaking out of tail loop" service=project.run updateID=fe634d86a7473445acb308ed
+time=2026-03-03T17:57:45.092+11:00 level=INFO msg="parsing state" service=project.run updateID=fe634d86a7473445acb308ed
+time=2026-03-03T17:57:45.092+11:00 level=INFO msg="INFO pushing partial state updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:57:45.103+11:00 level=INFO msg="generating types" root=/home/michael/sharpless
+time=2026-03-03T17:57:45.104+11:00 level=INFO msg="canceling partial" service=project.run updateID=fe634d86a7473445acb308ed
+time=2026-03-03T17:57:45.104+11:00 level=INFO msg="waiting for partial to exit" service=project.run updateID=fe634d86a7473445acb308ed
+time=2026-03-03T17:57:45.236+11:00 level=INFO msg="INFO pushing eventlog updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:57:45.236+11:00 level=INFO msg="INFO pushing snapshot updateID=fe634d86a7473445acb308ed"
+time=2026-03-03T17:57:45.420+11:00 level=INFO msg="INFO putting update app=sharpless stage=production"
+time=2026-03-03T17:57:45.485+11:00 level=INFO msg="done running stack command" service=project.run updateID=fe634d86a7473445acb308ed resources=42
+time=2026-03-03T17:57:45.488+11:00 level=INFO msg="INFO unlocking app=sharpless stage=production"
+time=2026-03-03T17:57:45.551+11:00 level=INFO msg="shutting down server" service=server
+time=2026-03-03T17:57:45.552+11:00 level=INFO msg="server done" service=server

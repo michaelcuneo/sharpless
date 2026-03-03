@@ -1,0 +1,6 @@
+time=2026-03-03T16:15:30.628+11:00 level=INFO msg="checking for pulumi" path=/home/michael/.config/sst/bin/pulumi
+time=2026-03-03T16:15:30.710+11:00 level=INFO msg="checking for bun" path=/home/michael/.config/sst/bin/bun
+time=2026-03-03T16:15:30.711+11:00 level=INFO msg="initializing ui" isTTY=true
+time=2026-03-03T16:15:30.711+11:00 level=INFO msg="initializing ui"time=2026-03-03T17:53:37.623+11:00 level=INFO msg=interrupted
+"initialized ui"
+time=2026-03-03T17:53:37.623+11:00 level=INFO msg=interrupted
