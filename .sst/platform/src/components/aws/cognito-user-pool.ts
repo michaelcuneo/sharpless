@@ -790,18 +790,19 @@ export class CognitoUserPool extends Component implements Link.Linkable {
                         { parent },
                       );
 
-                      new lambda.Permission(
-                        `${name}Permission${key}`,
-                        {
-                          action: "lambda:InvokeFunction",
-                          function: fn.arn,
-                          principal: "cognito-idp.amazonaws.com",
-                          sourceArn: userPool.arn,
-                        },
-                        { parent },
-                      );
-                      return fn.arn;
-                    }
+                        new lambda.Permission(
+                          `${name}Permission${key}`,
+                          {
+                            action: "lambda:InvokeFunction",
+                            function: fn.arn,
+                            qualifier: fn.qualifier.apply((qualifier) => qualifier!),
+                            principal: "cognito-idp.amazonaws.com",
+                            sourceArn: userPool.arn,
+                          },
+                          { parent },
+                        );
+                        return fn.targetArn;
+                      }
                   }),
               },
               { parent },

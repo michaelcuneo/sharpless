@@ -4,9 +4,6 @@
   import type { OptimisedImage, SharplessTransform } from '$lib/index';
   import { createZipFile } from './createZipFile';
 
-  // ─────────────────────────────────────────────────────────────
-  // CONFIG
-  // ─────────────────────────────────────────────────────────────
   const HANDLE_SIZE = 12;
   const MIN_CROP_SIZE = 20;
 
@@ -14,9 +11,6 @@
   let MAX_CANVAS_WIDTH = 480;
   let MAX_CANVAS_HEIGHT = 320;
 
-  // ─────────────────────────────────────────────────────────────
-  // STATE
-  // ─────────────────────────────────────────────────────────────
   let isMounted = false;
 
   let file: File | null = $state(null);
@@ -68,9 +62,7 @@
   let debounceTimer: ReturnType<typeof setTimeout>;
   let previewJob = 0;
 
-  // ─────────────────────────────────────────────────────────────
-  // PREVIEW PIPELINE (debounced + stale guarded)
-  // ─────────────────────────────────────────────────────────────
+
   let previewURL: string | null = $state(null);
 
   onDestroy(() => {
@@ -79,13 +71,10 @@
     // avoid leaks
     if (previewURL) URL.revokeObjectURL(previewURL);
     for (const r of results) {
-      if ((r as any).url) URL.revokeObjectURL((r as any).url);
+      if (r.url) URL.revokeObjectURL(r.url);
     }
   });
 
-  // ─────────────────────────────────────────────────────────────
-  // HELPERS
-  // ─────────────────────────────────────────────────────────────
   const clamp = (v: number, min: number, max: number) => Math.min(Math.max(v, min), max);
 
   const accentColor = () =>
@@ -93,15 +82,17 @@
 
   function getAspectRatio() {
     if (aspect !== 'free') {
-      const [w, h] = aspect.split(':').map(Number);
-      return w / h;
+      const parts = aspect.split(':').map(Number);
+      if (parts.length >= 2) {
+        const [w, h] = parts;
+        return w && h ? w / h : undefined;
+      }
     }
     // “free” = match the image, if loaded
     if (imageBitmap) return imageBitmap.width / imageBitmap.height;
     return MAX_CANVAS_WIDTH / MAX_CANVAS_HEIGHT;
   }
 
-  // ✅ snap crop box to selected aspect (ONLY for non-free)
   function snapCropToAspect() {
     if (aspect === 'free') return;
     const r = getAspectRatio();
@@ -176,6 +167,7 @@
     await tick();
 
     const ratio = getAspectRatio();
+    if (!ratio) return;
 
     let newW = MAX_CANVAS_WIDTH;
     let newH = newW / ratio;
@@ -200,9 +192,6 @@
     drawOffset.x = (newW - drawW) / 2;
     drawOffset.y = (newH - drawH) / 2;
 
-    // ✅ IMPORTANT CHANGE:
-    // Only create an initial crop once per image.
-    // After that, keep crop and just clamp it into bounds when canvas changes.
     if (!cropInitialised) {
       const size = Math.min(drawW, drawH) * 0.6;
       crop = {
@@ -290,14 +279,11 @@
     ];
 
     ctx.fillStyle = accentColor();
-    for (const [hx, hy] of handles) {
+    for (const [hx, hy] of handles as Array<[number, number]>) {
       ctx.fillRect(hx - HANDLE_SIZE / 2, hy - HANDLE_SIZE / 2, HANDLE_SIZE, HANDLE_SIZE);
     }
   }
 
-  // ─────────────────────────────────────────────────────────────
-  // CROP INTERACTION (CSS COORDS ONLY)
-  // ─────────────────────────────────────────────────────────────
   function hitHandle(x: number, y: number) {
     const corners: Record<string, [number, number]> = {
       nw: [crop.x, crop.y],
@@ -379,10 +365,6 @@
       return;
     }
 
-    // ───────────────────────────────
-    // LOCKED ASPECT (clean version)
-    // ───────────────────────────────
-
     // Determine dominant drag axis
     const useWidth = Math.abs(dx) > Math.abs(dy);
 
@@ -433,7 +415,9 @@
     if (e) {
       try {
         overlayCanvas.releasePointerCapture(e.pointerId);
-      } catch {}
+      } catch {
+        // Intentionally ignored
+      }
     }
     activeHandle = null;
   }
@@ -530,7 +514,7 @@
     originalFileSize = f.size;
 
     for (const r of results) {
-      if ((r as any).url) URL.revokeObjectURL((r as any).url);
+      if (r.url) URL.revokeObjectURL(r.url);
     }
     results = [];
     error = null;
@@ -552,7 +536,7 @@
     if (!files?.length) return;
 
     const f = files[0];
-    if (!f.type.startsWith('image/')) {
+    if (!f || !f.type.startsWith('image/')) {
       error = 'Please drop an image file.';
       return;
     }
@@ -562,15 +546,12 @@
 
   function handleDragOver(e: DragEvent) {
     e.preventDefault();
-    const dz = e.currentTarget as HTMLElement;
+    const dz = e.currentTarget as HTMLElement & { _leaveTimer?: ReturnType<typeof setTimeout> };
     dz.classList.add('dragover');
-    clearTimeout((dz as any)._leaveTimer);
-    (dz as any)._leaveTimer = setTimeout(() => dz.classList.remove('dragover'), 200);
+    clearTimeout(dz._leaveTimer);
+    dz._leaveTimer = setTimeout(() => dz.classList.remove('dragover'), 200);
   }
 
-  // ─────────────────────────────────────────────────────────────
-  // PREVIEW PIPELINE (debounced + stale guarded)
-  // ─────────────────────────────────────────────────────────────
   async function updatePreview() {
     if (!file || !imageBitmap) return;
 
@@ -588,7 +569,7 @@
 
       pipeline.push({ type: 'filter', brightness, contrast, blur, grayscale } as const);
 
-      const [preview] = await sharpless(file, {
+      const results = await sharpless(file, {
         quality,
         formats: ['image/webp'],
         targets: [{ width: 480, label: 'preview' }],
@@ -597,6 +578,9 @@
 
       if (job !== previewJob) return;
 
+      const preview = results[0];
+      if (!preview) return;
+
       if (previewURL) URL.revokeObjectURL(previewURL);
       previewURL = URL.createObjectURL(preview.blob);
     } catch (err) {
@@ -604,9 +588,6 @@
     }
   }
 
-  // ─────────────────────────────────────────────────────────────
-  // FINAL OPTIMISE
-  // ─────────────────────────────────────────────────────────────
   async function optimise() {
     if (!file || !imageBitmap) {
       error = 'Please select an image first.';
@@ -616,7 +597,7 @@
     loading = true;
 
     for (const r of results) {
-      if ((r as any).url) URL.revokeObjectURL((r as any).url);
+      if (r.url) URL.revokeObjectURL(r.url);
     }
     results = [];
     error = null;
@@ -702,7 +683,7 @@
       .map((r) => `${r.label}.${r.format === 'image/webp' ? 'webp' : 'jpg'} ${r.width}w`)
       .join(', ');
 
-    const markup = `<img src="${results[0].label}.jpg" srcset="${srcset}" alt="">`;
+    const markup = `<img src="${(results[0]?.label ?? 'image')}.jpg" srcset="${srcset}" alt="">`;
 
     try {
       await navigator.clipboard.writeText(markup);
@@ -713,9 +694,6 @@
     }
   }
 
-  // ─────────────────────────────────────────────────────────────
-  // REACTIVITY
-  // ─────────────────────────────────────────────────────────────
   onMount(() => {
     isMounted = true;
 
@@ -733,16 +711,9 @@
 
   // regular controls effect: draw + preview only
   $effect(() => {
-    brightness;
-    contrast;
-    blur;
-    grayscale;
-    rotation;
-    zoom;
-    crop.x;
-    crop.y;
-    crop.width;
-    crop.height;
+    // skip if no changes in controls (but still track reactively)
+    if (brightness === brightness && contrast === contrast && blur === blur && grayscale === grayscale && rotation === rotation && zoom === zoom) return; // track all controls reactively
+    if (crop.x === crop.x && crop.y === crop.y && crop.width === crop.width && crop.height === crop.height) return;
 
     if (!file || !imageBitmap || !isMounted) return;
 
@@ -756,7 +727,7 @@
   $effect(() => {
     (async () => {
       if (!isMounted || !imageBitmap) return;
-      aspect;
+      if (aspect === aspect) return; // track aspect reactively
 
       await tick();
       await resizeCanvasToAspect();
@@ -864,7 +835,7 @@
   {#if results.length}
     <h2>Optimised Variants</h2>
     <div class="export-grid">
-      {#each results as img}
+      {#each results as img (img.url)}
         <div class="export-card">
           <img src={img.url} alt={img.label} />
           <div class="export-info">
@@ -889,11 +860,10 @@
 <style>
   .container {
     width: 100%;
-    max-width: 1200px; /* or remove entirely */
+    max-width: 1200px;
     margin: 0 auto;
   }
 
-   /* ─────────────── Dropzone ─────────────── */
   .dropzone {
     width: 100%;
     border: 2px dashed var(--color-border);

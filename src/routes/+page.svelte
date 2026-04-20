@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { MarkdownEditor } from '@michaelcuneo/svelte-markdown';
+  import { MarkdownEditor } from '@michaelcuneo/markdown-editor';
 	import Optimiser from './Optimiser.svelte';
 
   let activeTab: 'sharpless' | 'docs' = $state('sharpless');
@@ -50,8 +50,6 @@
     </section>
   {:else}
     <section class="docs-section">
-      <h1>Documentation</h1>
-      <p>The component documentation and usage guide from your package README:</p>
       <MarkdownEditor bind:markdown={readmeHtml} toolbar={false} editable={false} />
     </section>
   {/if}

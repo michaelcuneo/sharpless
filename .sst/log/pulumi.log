@@ -1,167 +1,106 @@
 Updating (production):
 
- +  pulumi:pulumi:Stack sharpless-production creating (0s) 
+@ updating.......
+ ++ command:local:Command SharplessWebBuilder creating replacement (0s) [diff: ]
+ ++ command:local:Command SharplessWebBuilder creating replacement (0s) [diff: ]; 
+ ++ command:local:Command SharplessWebBuilder creating replacement (0s) [diff: ]; > @michaelcuneo/sharpless@0.0.1 build
+ ++ command:local:Command SharplessWebBuilder creating replacement (0s) [diff: ]; > vite build
+ ++ command:local:Command SharplessWebBuilder creating replacement (0s) [diff: ]; 
 @ updating....
- +  sst:sst:LinkRef SharplessWebLinkRef creating (0s) 
- +  sst:aws:SvelteKit SharplessWeb creating (0s) 
-@ updating.....
- +  pulumi:providers:aws AwsProvider.sst.us-east-1 creating (0s) 
- +  pulumi:providers:aws AwsProvider.sst.us-east-1 created (0.00s) 
+ ++ command:local:Command SharplessWebBuilder creating replacement (0s) [diff: ]; vite v7.3.1 building ssr environment for production...
+ ++ command:local:Command SharplessWebBuilder creating replacement (0s) [diff: ]; 📘 Synced README.md → static/README.md
+ ++ command:local:Command SharplessWebBuilder creating replacement (0s) [diff: ]; transforming...
+@ updating.......
+ ++ command:local:Command SharplessWebBuilder creating replacement (4s) [diff: ]; "ViewUpdate" is imported from external module "@codemirror/view" but never used in "node_modules/@michaelcuneo/markdown-editor/dist/editor/plugins/codemirrorBlockPlugin.js".
+ ++ command:local:Command SharplessWebBuilder creating replacement (4s) [diff: ]; ✓ 3873 modules transformed.
+ ++ command:local:Command SharplessWebBuilder creating replacement (4s) [diff: ]; rendering chunks...
+ ++ command:local:Command SharplessWebBuilder creating replacement (5s) [diff: ]; vite v7.3.1 building client environment for production...
+ ++ command:local:Command SharplessWebBuilder creating replacement (5s) [diff: ]; 📘 Synced README.md → static/README.md
+ ++ command:local:Command SharplessWebBuilder creating replacement (5s) [diff: ]; transforming...
+@ updating........
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; ✓ 3944 modules transformed.
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; rendering chunks...
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; computing gzip size...
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/client/_app/version.json                         0.03 kB │ gzip:   0.05 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/client/.vite/manifest.json                       4.59 kB │ gzip:   0.82 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/client/_app/immutable/assets/2.DCpkJMic.css      5.68 kB │ gzip:   1.33 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/client/_app/immutable/assets/0.B7CTuhlH.css     26.58 kB │ gzip:   5.87 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/client/_app/immutable/chunks/PN3xMDlR.js         0.03 kB │ gzip:   0.05 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/client/_app/immutable/nodes/2.DU5-MxVp.js        0.07 kB │ gzip:   0.08 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/client/_app/immutable/entry/start.BgNIi3K1.js    0.08 kB │ gzip:   0.09 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/client/_app/immutable/chunks/CMQdgb6z.js         0.30 kB │ gzip:   0.22 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/client/_app/immutable/nodes/1.CNP91won.js        0.99 kB │ gzip:   0.58 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/client/_app/immutable/chunks/B7mOXaia.js         1.89 kB │ gzip:   1.06 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/client/_app/immutable/chunks/GXWMtdgJ.js         3.69 kB │ gzip:   1.58 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/client/_app/immutable/entry/app.BfRxAnmV.js      4.47 kB │ gzip:   2.05 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/client/_app/immutable/chunks/BfYKaegQ.js         7.02 kB │ gzip:   3.26 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/client/_app/immutable/chunks/CIifcL79.js         7.54 kB │ gzip:   2.40 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/client/_app/immutable/chunks/rgSC2AYV.js         8.84 kB │ gzip:   3.93 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/client/_app/immutable/nodes/0.bil4aQ87.js        9.58 kB │ gzip:   3.49 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/client/_app/immutable/chunks/BXQ3e0VH.js        23.62 kB │ gzip:   9.29 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/client/_app/immutable/chunks/CQTvg06O.js        26.10 kB │ gzip:  10.27 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/client/_app/immutable/chunks/CE03gHoZ.js       153.94 kB │ gzip:  49.84 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/client/_app/immutable/chunks/D-lz6-kc.js       265.60 kB │ gzip:  97.49 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/client/_app/immutable/chunks/CyREDptZ.js       568.96 kB │ gzip: 201.32 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; ✓ built in 5.12s
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; 
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; (!) Some chunks are larger than 500 kB after minification. Consider:
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; - Using dynamic import() to code-split the application
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; - Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
 @ updating....
- +  sst:aws:Bucket SharplessWebAssets creating (0s) 
- +  sst:aws:CDN SharplessWebCdn creating (0s) 
- +  aws:cloudfront:KeyValueStore SharplessWebKvStore creating (0s) 
- +  aws:cloudfront:CachePolicy SharplessWebServerCachePolicy creating (0s) 
- +  sst:aws:Certificate SharplessWebCdnSsl creating (0s) 
- +  aws:s3:Bucket SharplessWebAssetsBucket creating (0s) 
- +  aws:acm:Certificate SharplessWebCdnSslCertificate creating (0s) 
- +  command:local:Command SharplessWebBuilder creating (0s) 
- +  command:local:Command SharplessWebBuilder creating (0s) 
- +  command:local:Command SharplessWebBuilder creating (0s) > @michaelcuneo/sharpless@0.0.1 build
- +  command:local:Command SharplessWebBuilder creating (0s) > vite build
- +  command:local:Command SharplessWebBuilder creating (0s) 
- +  command:local:Command SharplessWebBuilder creating (0s) vite v7.2.1 building ssr environment for production...
- +  command:local:Command SharplessWebBuilder creating (0s) 📘 Synced README.md → static/README.md
- +  command:local:Command SharplessWebBuilder creating (0s) transforming...
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/server/.vite/manifest.json                           2.79 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/server/_app/immutable/assets/_page.BBJPx2G-.css      5.63 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/server/_app/immutable/assets/_layout.Bsw0PW_O.css   26.36 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/server/internal.js                                   0.33 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/server/chunks/equality.js                            0.33 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/server/chunks/environment.js                         0.66 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/server/chunks/utils.js                               1.15 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/server/entries/fallbacks/error.svelte.js             1.32 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/server/chunks/context.js                             2.94 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/server/entries/pages/_page.svelte.js                 6.98 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/server/chunks/exports.js                             7.04 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/server/entries/pages/_layout.svelte.js              10.44 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/server/remote-entry.js                              18.99 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/server/chunks/shared.js                             27.07 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/server/chunks/index.js                              35.47 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/server/chunks/internal.js                           81.38 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; .svelte-kit/output/server/index.js                                    123.22 kB
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; ✓ built in 9.92s
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; 
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; Run npm run preview to preview your production build locally.
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; 
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ]; > Using @sveltejs/adapter-auto
+ ++ command:local:Command SharplessWebBuilder creating replacement (10s) [diff: ];   ✔ done
+ ++ command:local:Command SharplessWebBuilder created replacement (10s) [diff: ];   ✔ done
+ +- command:local:Command SharplessWebBuilder replacing (0s) [diff: ];   ✔ done
+ +- command:local:Command SharplessWebBuilder replaced (0.00s) [diff: ];   ✔ done
 @ updating....
- +  aws:s3:Bucket SharplessWebAssetsBucket created (1.00s) 
- +  aws:s3:BucketCorsConfiguration SharplessWebAssetsCors creating (0s) 
- +  aws:s3:BucketPublicAccessBlock SharplessWebAssetsPublicAccessBlock creating (0s) 
- +  aws:cloudfront:CachePolicy SharplessWebServerCachePolicy created (1s) 
- +  command:local:Command SharplessWebBuilder creating (1s) "Node" is imported from external module "prosemirror-model" but never used in "node_modules/@michaelcuneo/svelte-markdown/dist/editor/tasks/markdownTaskSupport.js" and "node_modules/@michaelcuneo/svelte-markdown/dist/editor/schema/tasklistSchema.js".
- +  command:local:Command SharplessWebBuilder creating (1s) "ViewUpdate" is imported from external module "@codemirror/view" but never used in "node_modules/@michaelcuneo/svelte-markdown/dist/editor/theme/codeMirrorTheme.js" and "node_modules/@michaelcuneo/svelte-markdown/dist/editor/plugins/codemirrorBlockPlugin.js".
- +  command:local:Command SharplessWebBuilder creating (1s) ✓ 217 modules transformed.
- +  command:local:Command SharplessWebBuilder creating (1s) rendering chunks...
- +  aws:s3:BucketPublicAccessBlock SharplessWebAssetsPublicAccessBlock created (0.27s) 
- +  aws:s3:BucketPolicy SharplessWebAssetsPolicy creating (0s) 
- +  command:local:Command SharplessWebBuilder creating (1s) vite v7.2.1 building client environment for production...
- +  command:local:Command SharplessWebBuilder creating (1s) 📘 Synced README.md → static/README.md
- +  command:local:Command SharplessWebBuilder creating (1s) transforming...
- +  aws:s3:BucketCorsConfiguration SharplessWebAssetsCors created (0.40s) 
+ ~  pulumi-nodejs:dynamic:Resource SharplessWebAssetFiles.sst.aws.BucketFiles updating (0s) [diff: ~files]
+ ++ aws:s3:BucketObjectv2 SharplessWebServerApsoutheast2Code creating replacement (0s) [diff: ~key,source,versionId]
+ ~  pulumi-nodejs:dynamic:Resource SharplessWebAssetFiles.sst.aws.BucketFiles updated (0.22s) [diff: ~files]
+ ++ aws:s3:BucketObjectv2 SharplessWebServerApsoutheast2Code created replacement (0.21s) [diff: ~key,source,versionId]
+ +- aws:s3:BucketObjectv2 SharplessWebServerApsoutheast2Code replacing (0s) [diff: ~key,source,versionId]
+ +- aws:s3:BucketObjectv2 SharplessWebServerApsoutheast2Code replaced (0.00s) [diff: ~key,source,versionId]
+ ~  aws:lambda:Function SharplessWebServerApsoutheast2Function updating (0s) [diff: ~lastModified,s3Key]
+@ updating.........
+ ~  aws:lambda:Function SharplessWebServerApsoutheast2Function updated (5s) [diff: ~lastModified,s3Key]
+ ~  pulumi-nodejs:dynamic:Resource SharplessWebInvalidation.sst.aws.DistributionInvalidation updating (0s) [diff: ~version]
 @ updating....
- +  aws:s3:BucketPolicy SharplessWebAssetsPolicy created (0.38s) 
- +  command:local:Command SharplessWebBuilder creating (2s) ✓ 290 modules transformed.
- +  command:local:Command SharplessWebBuilder creating (2s) rendering chunks...
-@ updating....
- +  command:local:Command SharplessWebBuilder creating (2s) computing gzip size...
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/client/_app/version.json                         0.03 kB │ gzip:   0.05 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/client/.vite/manifest.json                       3.25 kB │ gzip:   0.63 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/client/_app/immutable/assets/2.DCpkJMic.css      5.68 kB │ gzip:   1.33 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/client/_app/immutable/assets/0.cchqCITp.css      8.45 kB │ gzip:   2.02 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/client/_app/immutable/chunks/BQ-SyX83.js         0.03 kB │ gzip:   0.05 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/client/_app/immutable/entry/start.CyV5kMkr.js    0.08 kB │ gzip:   0.09 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/client/_app/immutable/chunks/BBG3GjzI.js         0.37 kB │ gzip:   0.26 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/client/_app/immutable/chunks/DYtCn6x2.js         0.64 kB │ gzip:   0.40 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/client/_app/immutable/chunks/CMonJ7pO.js         0.93 kB │ gzip:   0.54 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/client/_app/immutable/nodes/1.DCPJgzsr.js        0.98 kB │ gzip:   0.58 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/client/_app/immutable/chunks/DyRNZrZ1.js         2.38 kB │ gzip:   1.13 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/client/_app/immutable/entry/app.DQft3yH9.js      5.44 kB │ gzip:   2.57 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/client/_app/immutable/chunks/BH8zPiPm.js         6.96 kB │ gzip:   3.07 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/client/_app/immutable/nodes/0.CsO2xG63.js        9.69 kB │ gzip:   3.56 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/client/_app/immutable/chunks/BM3_k3bj.js        22.18 kB │ gzip:   8.65 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/client/_app/immutable/chunks/DUHcvY1X.js        26.19 kB │ gzip:  10.31 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/client/_app/immutable/nodes/2.Y4TT4N61.js      893.36 kB │ gzip: 317.70 kB
- +  command:local:Command SharplessWebBuilder creating (2s) ✓ built in 1.36s
- +  command:local:Command SharplessWebBuilder creating (2s) 
- +  command:local:Command SharplessWebBuilder creating (2s) (!) Some chunks are larger than 500 kB after minification. Consider:
- +  command:local:Command SharplessWebBuilder creating (2s) - Using dynamic import() to code-split the application
- +  command:local:Command SharplessWebBuilder creating (2s) - Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
- +  command:local:Command SharplessWebBuilder creating (2s) - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/server/.vite/manifest.json                           2.92 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/server/_app/immutable/assets/_page.BBJPx2G-.css      5.63 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/server/_app/immutable/assets/_layout.CRms5iAJ.css    8.38 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/server/internal.js                                   0.33 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/server/chunks/equality.js                            0.33 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/server/chunks/environment.js                         0.66 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/server/chunks/utils2.js                              1.11 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/server/chunks/utils.js                               1.15 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/server/chunks/shared.js                              1.35 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/server/entries/fallbacks/error.svelte.js             1.36 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/server/chunks/context.js                             1.70 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/server/entries/pages/_page.svelte.js                 6.96 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/server/chunks/exports.js                             6.97 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/server/entries/pages/_layout.svelte.js              10.48 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/server/chunks/index.js                              25.83 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/server/remote-entry.js                              27.94 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/server/chunks/internal.js                           75.03 kB
- +  command:local:Command SharplessWebBuilder creating (2s) .svelte-kit/output/server/index.js                                    126.04 kB
- +  command:local:Command SharplessWebBuilder creating (2s) ✓ built in 2.44s
- +  command:local:Command SharplessWebBuilder creating (2s) 
- +  command:local:Command SharplessWebBuilder creating (2s) Run npm run preview to preview your production build locally.
- +  command:local:Command SharplessWebBuilder creating (2s) 
- +  command:local:Command SharplessWebBuilder creating (2s) > Using @sveltejs/adapter-auto
- +  command:local:Command SharplessWebBuilder creating (2s)   ✔ done
- +  command:local:Command SharplessWebBuilder created (2s)   ✔ done
-@ updating....
- +  pulumi:providers:aws AwsProvider.sst.ap-southeast-2 creating (0s) 
- +  random:index:RandomBytes LambdaEncryptionKey creating (0s) 
- +  pulumi:providers:aws AwsProvider.sst.ap-southeast-2 created (0.01s) 
- +  random:index:RandomBytes LambdaEncryptionKey created (0.01s) 
- +  sst:aws:Function SharplessWebServerApsoutheast2 creating (0s) 
- +  pulumi-nodejs:dynamic:Resource SharplessWebAssetFiles.sst.aws.BucketFiles creating (0s) 
- +  aws:cloudwatch:LogGroup SharplessWebServerApsoutheast2LogGroup creating (0s) 
- +  aws:iam:Role SharplessWebServerApsoutheast2Role creating (0s) 
-@ updating....
- +  aws:cloudwatch:LogGroup SharplessWebServerApsoutheast2LogGroup created (0.22s) 
- +  pulumi-nodejs:dynamic:Resource SharplessWebAssetFiles.sst.aws.BucketFiles created (0.28s) 
- +  aws:s3:BucketObjectv2 SharplessWebServerApsoutheast2Code creating (0s) 
- +  aws:s3:BucketObjectv2 SharplessWebServerApsoutheast2Code created (0.18s) 
- +  aws:acm:Certificate SharplessWebCdnSslCertificate created (5s) 
- +  pulumi-nodejs:dynamic:Resource SharplessWebCdnSslCNAMEZoneLookup173977e7adf299f12fec289d133dbc92sharplessmichaelcuneocomau.sst.aws.HostedZoneLookup creating (0s) 
-@ updating....
- +  pulumi-nodejs:dynamic:Resource SharplessWebCdnSslCNAMEZoneLookup173977e7adf299f12fec289d133dbc92sharplessmichaelcuneocomau.sst.aws.HostedZoneLookup created (0.92s) 
- +  aws:route53:Record SharplessWebCdnSslCNAMERecord173977e7adf299f12fec289d133dbc92sharplessmichaelcuneocomau creating (0s) 
-@ updating....
- +  aws:iam:Role SharplessWebServerApsoutheast2Role created (2s) 
- +  aws:lambda:Function SharplessWebServerApsoutheast2Function creating (0s) 
-@ updating......
- +  aws:cloudfront:KeyValueStore SharplessWebKvStore created (9s) 
- +  aws:cloudfront:Function SharplessWebCloudfrontFunctionRequest creating (0s) 
-@ updating......
- +  aws:cloudfront:Function SharplessWebCloudfrontFunctionRequest created (3s) 
-@ updating...................
- +  aws:lambda:Function SharplessWebServerApsoutheast2Function created (22s) 
- +  aws:lambda:Permission SharplessWebServerApsoutheast2InvokeFunction creating (0s) 
- +  aws:lambda:FunctionUrl SharplessWebServerApsoutheast2Url creating (0s) 
- +  aws:lambda:Permission SharplessWebPublicFunctionUrlAccessApsoutheast2 creating (0s) 
- +  aws:lambda:Permission SharplessWebServerApsoutheast2InvokeFunction created (0.15s) 
- +  aws:lambda:Permission SharplessWebPublicFunctionUrlAccessApsoutheast2 created (0.26s) 
-@ updating....
- +  aws:lambda:FunctionUrl SharplessWebServerApsoutheast2Url created (0.66s) 
- +  pulumi-nodejs:dynamic:Resource SharplessWebKvKeys.sst.aws.KvKeys creating (0s) 
-@ updating....
- +  pulumi-nodejs:dynamic:Resource SharplessWebKvKeys.sst.aws.KvKeys created (1s) 
-@ updating............
- +  aws:route53:Record SharplessWebCdnSslCNAMERecord173977e7adf299f12fec289d133dbc92sharplessmichaelcuneocomau created (33s) 
- +  aws:acm:CertificateValidation SharplessWebCdnSslValidation creating (0s) 
-@ updating....
- +  aws:acm:CertificateValidation SharplessWebCdnSslValidation created (1s) 
- +  aws:cloudfront:Distribution SharplessWebCdnDistribution creating (0s) 
-@ updating......
- +  aws:cloudfront:Distribution SharplessWebCdnDistribution created (3s) 
-@ updating....
- +  pulumi-nodejs:dynamic:Resource SharplessWebCdnWaiter.sst.aws.DistributionDeploymentWaiter creating (0s) 
- +  pulumi-nodejs:dynamic:Resource SharplessWebCdnAAAAZoneLookupSharplessmichaelcuneocomau.sst.aws.HostedZoneLookup creating (0s) 
- +  pulumi-nodejs:dynamic:Resource SharplessWebCdnAZoneLookupSharplessmichaelcuneocomau.sst.aws.HostedZoneLookup creating (0s) 
- +  pulumi-nodejs:dynamic:Resource SharplessWebInvalidation.sst.aws.DistributionInvalidation creating (0s) 
- +  pulumi-nodejs:dynamic:Resource SharplessWebCdnAAAAZoneLookupSharplessmichaelcuneocomau.sst.aws.HostedZoneLookup created (0.87s) 
- +  pulumi-nodejs:dynamic:Resource SharplessWebCdnAZoneLookupSharplessmichaelcuneocomau.sst.aws.HostedZoneLookup created (0.87s) 
- +  aws:route53:Record SharplessWebCdnAAAARecordSharplessmichaelcuneocomau creating (0s) 
- +  aws:route53:Record SharplessWebCdnARecordSharplessmichaelcuneocomau creating (0s) 
- +  pulumi-nodejs:dynamic:Resource SharplessWebInvalidation.sst.aws.DistributionInvalidation created (0.91s) 
-@ updating.....................................
- +  aws:route53:Record SharplessWebCdnARecordSharplessmichaelcuneocomau created (34s) 
- +  aws:route53:Record SharplessWebCdnAAAARecordSharplessmichaelcuneocomau created (34s) 
-@ updating................................................................................................................................................................
- +  pulumi-nodejs:dynamic:Resource SharplessWebCdnWaiter.sst.aws.DistributionDeploymentWaiter created (191s) 
-@ updating....
- +  pulumi:pulumi:Stack sharpless-production created (240s) 
+ ~  pulumi-nodejs:dynamic:Resource SharplessWebInvalidation.sst.aws.DistributionInvalidation updated (0.99s) [diff: ~version]
+ -- aws:s3:BucketObjectv2 SharplessWebServerApsoutheast2Code deleting original (0s) [diff: ~key,source,versionId]
+ -- command:local:Command SharplessWebBuilder deleting original (0s) [diff: ];   ✔ done
+ -- command:local:Command SharplessWebBuilder deleted original (0.02s) [diff: ];   ✔ done
+ -- aws:s3:BucketObjectv2 SharplessWebServerApsoutheast2Code deleted original (0.08s) [diff: ~key,source,versionId]
+    pulumi:pulumi:Stack sharpless-production  
 Outputs:
     _protect: true
     web     : "https://sharpless.michaelcuneo.com.au"
 
 Resources:
-    + 38 created
+    ~ 3 updated
+    +-2 replaced
+    5 changes. 34 unchanged
 
-Duration: 4m1s
+Duration: 24s
 
